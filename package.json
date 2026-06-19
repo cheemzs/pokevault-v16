@@ -1,0 +1,9 @@
+{
+  "name": "pokevault-v16",
+  "version": "16.0.0",
+  "description": "Pok\u00e9Vault v16 - Pok\u00e9mon card portfolio tracker with trade analyser",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {}
+}
